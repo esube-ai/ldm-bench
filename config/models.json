@@ -632,7 +632,7 @@
     {
       "id": "baseten-bison-1",
       "label": "Bison 1",
-      "vendor": "Baseten",
+      "vendor": "Base Labs",
       "provider": "openrouter-decisions",
       "model": "baseten/bison-1",
       "vision": true,
@@ -648,7 +648,7 @@
     {
       "id": "baseten-elephant-1",
       "label": "Elephant 1",
-      "vendor": "Baseten",
+      "vendor": "Base Labs",
       "provider": "openrouter-decisions",
       "model": "baseten/elephant-1",
       "vision": true,
@@ -664,7 +664,7 @@
     {
       "id": "baseten-groundhog-1",
       "label": "Groundhog 1",
-      "vendor": "Baseten",
+      "vendor": "Base Labs",
       "provider": "openrouter-decisions",
       "model": "baseten/groundhog-1",
       "vision": true,
@@ -680,7 +680,7 @@
     {
       "id": "baseten-joey-1",
       "label": "Joey 1",
-      "vendor": "Baseten",
+      "vendor": "Base Labs",
       "provider": "openrouter-decisions",
       "model": "baseten/joey-1",
       "vision": true,
@@ -696,7 +696,7 @@
     {
       "id": "baseten-mammoth-1",
       "label": "Mammoth 1",
-      "vendor": "Baseten",
+      "vendor": "Base Labs",
       "provider": "openrouter-decisions",
       "model": "baseten/mammoth-1",
       "vision": true,

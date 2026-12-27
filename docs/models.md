@@ -23,11 +23,11 @@ One `OPENROUTER_API_KEY` covers all of these.
 | `gemini-decision-1` | Gemini Decision 1 | Google | yes | `OPENROUTER_API_KEY` |
 | `gemini-decision-2` | Gemini Decision 2 | Google | yes | `OPENROUTER_API_KEY` |
 | `kev-4b` | Kev 4B | Jared Palmer | text | `OPENROUTER_API_KEY` |
-| `baseten-bison-1` | Bison 1 | Baseten | yes | `OPENROUTER_API_KEY` |
-| `baseten-elephant-1` | Elephant 1 | Baseten | yes | `OPENROUTER_API_KEY` |
-| `baseten-groundhog-1` | Groundhog 1 | Baseten | yes | `OPENROUTER_API_KEY` |
-| `baseten-joey-1` | Joey 1 | Baseten | yes | `OPENROUTER_API_KEY` |
-| `baseten-mammoth-1` | Mammoth 1 | Baseten | yes | `OPENROUTER_API_KEY` |
+| `baseten-bison-1` | Bison 1 | Base Labs | yes | `OPENROUTER_API_KEY` |
+| `baseten-elephant-1` | Elephant 1 | Base Labs | yes | `OPENROUTER_API_KEY` |
+| `baseten-groundhog-1` | Groundhog 1 | Base Labs | yes | `OPENROUTER_API_KEY` |
+| `baseten-joey-1` | Joey 1 | Base Labs | yes | `OPENROUTER_API_KEY` |
+| `baseten-mammoth-1` | Mammoth 1 | Base Labs | yes | `OPENROUTER_API_KEY` |
 | `cloudflare-clef` | Clef | Cloudflare | yes | `OPENROUTER_API_KEY` |
 | `cloudflare-clef-flash` | Clef Flash | Cloudflare | yes | `OPENROUTER_API_KEY` |
 | `cloudflare-clef-omni` | Clef Omni | Cloudflare | yes | `OPENROUTER_API_KEY` |
