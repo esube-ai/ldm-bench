@@ -9,6 +9,8 @@ from .errors import CallError
 
 def cmd_validate(args):
     from . import config, corpus, results
+    if not corpus.corpus_path().is_file():
+        raise SystemExit("The data is not here yet: download it to data/ldm/public first (README, step 3).")
     cases, manifest = corpus.load_cases(), corpus.load_manifest()
     corpus.validate_against_manifest(cases, manifest)
     models = config.load_models()

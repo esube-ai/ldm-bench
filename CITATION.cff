@@ -7,9 +7,10 @@ authors:
   - family-names: "Bekele"
     given-names: "Esube"
     orcid: "https://orcid.org/0000-0002-3306-4583"
-version: "2.3.0"
-date-released: "2026-12-26"
-license: MIT
+version: "2.3.1"
+date-released: "2026-12-27"
+doi: "10.57967/hf/10860"
+license-url: "https://huggingface.co/datasets/esube-ai/ldm-bench#licence"
 repository-code: "https://github.com/esube-ai/ldm-bench"
 repository: "https://huggingface.co/datasets/esube-ai/ldm-bench"
 url: "https://huggingface.co/datasets/esube-ai/ldm-bench"

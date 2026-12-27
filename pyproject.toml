@@ -1,13 +1,13 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "ldm-bench"
-version = "2.3.0"
+version = "2.3.1"
 description = "LDM Decision Bench: a benchmark for Large Decision Models"
 requires-python = ">=3.11"
-license = {text = "MIT"}
+license = "MIT"
 dependencies = []
 
 [project.optional-dependencies]
@@ -18,7 +18,7 @@ images = ["pillow>=12.3"]
 ldm-bench = "ldm_bench.__main__:main"
 
 [tool.setuptools.packages.find]
-include = ["ldm_bench*", "leaderboard*"]
+include = ["ldm_bench*"]
 
 [tool.setuptools.package-data]
 ldm_bench = ["data/*.json"]
