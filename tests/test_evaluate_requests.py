@@ -207,7 +207,7 @@ class Rules(unittest.TestCase):
             rec = json.loads(rec); self.assertEqual(rec["sha256_rounds"], R.sha(full["rounds"])); self.assertEqual([r["sha256"] for r in rec["table"]], [R.sha(r) for r in full["rounds"]]); self.assertEqual(table[-1]["private cases so far"], 6)
             self.assertEqual(sorted(json.loads((d / "out" / "upto-3.json").read_text())), sorted(i for r in full["rounds"] for v in r.values() for i in v))
 
-    def test_settings_are_complete(self): self.assertEqual(len(registry.load()["models"]), 39); self.assertIn("hosts is missing: {host: [dollars per million tokens in, out]}", registry.problems("x", {"kind": "decision", "route": "openrouter", "id": "a", "reads": [], "private": False}, registry.load()["routes"]))
+    def test_settings_are_complete(self): self.assertEqual(len(registry.load()["models"]), 45); self.assertIn("hosts is missing: {host: [dollars per million tokens in, out]}", registry.problems("x", {"kind": "decision", "route": "openrouter", "id": "a", "reads": [], "private": False}, registry.load()["routes"]))
 
 
 if __name__ == "__main__": unittest.main()
